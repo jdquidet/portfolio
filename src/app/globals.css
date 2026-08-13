@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@layer-base {
+@layer base {
   :root {
       /* Primary Japanese Minimalist Palette */
       --bg-paper: #FBFBFB;
