@@ -14,9 +14,9 @@ export function GridSection({
   className,
 }: GridSectionProps) {
   return (
-    <section className={cn("border-b border-grid", className)}>
+    <section className={cn("border-b border-(--border-grid)", className)}>
       {(title || code) && (
-        <div className="flex items-center justify-between border-b border-grid px-6 py-3 font-mono text-xs tracking-wider text-(--text-muted) uppercase">
+        <div className="flex items-center justify-between border-b border-(--border-grid) px-6 py-3 font-mono text-xs tracking-wider text-(--text-muted) uppercase">
           {code && <span className="text-(--accent-vermillion)">{code}</span>}
           {title && <span>{"// "}{title}</span>}
         </div>

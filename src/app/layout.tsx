@@ -27,7 +27,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <body className="min-h-screen font-sans antialiased selection:bg-[#D32F2F] selection:text-white">
-        <div className="mx-auto max-w-5xl border-x border-grid min-h-screen">
+        <div className="mx-auto max-w-5xl border-x border-(--border-grid) min-h-screen">
           {children}
         </div>
       </body>

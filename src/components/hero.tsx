@@ -12,7 +12,7 @@ export function Hero() {
             Software Engineer
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-light tracking-tight text-(--text-primary) leading tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-light tracking-tight text-(--text-primary) leading-tight">
             Building resilient architectures and seamless interfaces.
           </h1>
 
@@ -31,7 +31,7 @@ export function Hero() {
             href="https://github.com/jdquidet"
             target="_blank"
             rel="noreferrer"
-            className="flex items-center justify-between p-3 border border-grid hover:border-(--accent-vermillion) hover:text-(--accent-vermillion) transition-colors group"
+            className="flex items-center justify-between p-3 border border-(--border-grid) hover:border-(--accent-vermillion) hover:text-(--accent-vermillion) transition-colors group"
           >
             <span className="flex items-center gap-2">
               <FaGithub className="w-4 h-4" /> GitHub
@@ -43,7 +43,7 @@ export function Hero() {
             href="https://linkedin.com/in/jdquidet"
             target="_blank"
             rel="noreferrer"
-            className="flex items-center justify-between p-3 border border-grid hover:border-(--accent-vermillion) hover:text-(--accent-vermillion) transition-colors group"
+            className="flex items-center justify-between p-3 border border-(--border-grid) hover:border-(--accent-vermillion) hover:text-(--accent-vermillion) transition-colors group"
           >
             <span className="flex items-center gap-2">
               <FaLinkedin className="w-4 h-4" /> LinkedIn
@@ -53,7 +53,7 @@ export function Hero() {
 
           <a
             href="mailto:janalbertquidet@gmail.com"
-            className="flex items-center justify-between p-3 border border-grid hover:border-(--accent-vermillion) hover:text-(--accent-vermillion) transition-colors group">
+            className="flex items-center justify-between p-3 border border-(--border-grid) hover:border-(--accent-vermillion) hover:text-(--accent-vermillion) transition-colors group">
             <span className="flex items-center gap-2">
               <Mail className="w-4 h-4" /> Email
             </span>
@@ -63,7 +63,7 @@ export function Hero() {
           <a
             href="/resume.pdf"
             target="_blank"
-            className="flex items-center justify-between p-3 border border-grid hover:border-(--accent-vermillion) hover:text-(--accent-vermillion) transition-colors group"
+            className="flex items-center justify-between p-3 border border-(--border-grid) hover:border-(--accent-vermillion) hover:text-(--accent-vermillion) transition-colors group"
           >
             <span className="flex items-center gap-2">
               <FileText className="w-4 h-4" /> Resume PDF
