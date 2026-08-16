@@ -24,7 +24,7 @@ export function Header() {
   }, []);
 
   return (
-    <header className="border-b border-grid grid grid-cols-1 md:grid-cols-3 font-mono text-xs uppercase tracking-wider">
+    <header className="border-b border-grid grid grid-cols-1 md:grid-cols-2 font-mono text-xs uppercase tracking-wider">
       {/* Identity Tag */}
       <div className="p-4 md:p-5 border-b md:border-b-0 md:border-r border-grid flex items-center gap-2 text(--text-muted)">
         <span className="relative flex h-2 w-2">
